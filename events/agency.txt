@@ -1,0 +1,288 @@
+add_namespace = agency
+
+country_event = {
+	id = agency.1
+	title = agency.1.t
+	desc = agency.1.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = agency.1.a
+		ai_chance = { factor = 1 } # 0% шанс выбора этой опции ИИ
+		
+		hidden_effect = {
+			release = ANT
+			country_event = { id = agency.2 days = 3 } # вызвать следующий ивент
+			ANT = {
+				transfer_state = 376
+				transfer_state = 377
+				transfer_state = 378
+				transfer_state = 379
+				transfer_state = 380
+				transfer_state = 381
+				transfer_state = 382
+				transfer_state = 385
+				transfer_state = 386
+				transfer_state = 387
+				transfer_state = 388
+				transfer_state = 643
+				transfer_state = 642
+				transfer_state = 629
+				transfer_state = 631
+				add_state_core = 376 
+				add_state_core = 377
+				add_state_core = 378
+				add_state_core = 379
+				add_state_core = 380
+				add_state_core = 381
+				add_state_core = 382
+				add_state_core = 385
+				add_state_core = 386
+				add_state_core = 387
+				add_state_core = 388
+			}
+		}
+		ANT = {
+			change_tag_from = AGT
+		}
+	
+	}
+
+	option = {
+		name = agency.1.b
+		ai_chance = { factor = 99 } # 0% шанс выбора этой опции ИИ
+		ai_chance = { factor = 100 } # 100% шанс выбора этой опции ИИ		
+		# Альтернатива без перехода
+		add_stability = 0.1
+		hidden_effect = {
+			release = ANT
+			country_event = { id = agency.2 days = 3 } # вызвать следующий ивент
+			ANT = {
+				transfer_state = 376
+				transfer_state = 377
+				transfer_state = 378
+				transfer_state = 379
+				transfer_state = 380
+				transfer_state = 381
+				transfer_state = 382
+				transfer_state = 385
+				transfer_state = 386
+				transfer_state = 387
+				transfer_state = 388
+				add_state_core = 376 
+				add_state_core = 377
+				add_state_core = 378
+				add_state_core = 379
+				add_state_core = 380
+				add_state_core = 381
+				add_state_core = 382
+				add_state_core = 385
+				add_state_core = 386
+				add_state_core = 387
+				add_state_core = 388
+			}
+		}
+	}	
+}
+
+country_event = {
+	id = agency.2
+	title = agency.2.t
+	desc = agency.2.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = agency.2.a
+		ai_chance = { factor = 1 } # 0% шанс выбора этой опции ИИ
+		MKM = {
+			change_tag_from = AGT
+		}
+		hidden_effect = { 
+			country_event = { id = agency.3 days = 3 }
+			release = MKM
+			MKM = {
+				transfer_state = 375
+				transfer_state = 374
+				transfer_state = 383
+				transfer_state = 384
+				transfer_state = 390
+				transfer_state = 389
+				add_state_core = 375
+				add_state_core = 374
+				add_state_core = 383
+				add_state_core = 383
+				add_state_core = 390
+				add_state_core = 389
+			}
+		}
+	}
+	
+	option = {
+		name = agency.2.b
+		ai_chance = { factor = 99 } # 100% шанс выбора этой опции ИИ
+		# Ничего не делает
+		hidden_effect = { 
+			country_event = { id = agency.3 days = 3 }
+			release = MKM
+			MKM = {
+				transfer_state = 375
+				transfer_state = 374
+				transfer_state = 383
+				transfer_state = 384
+				transfer_state = 390
+				transfer_state = 389
+				add_state_core = 375
+				add_state_core = 374
+				add_state_core = 383
+				add_state_core = 383
+				add_state_core = 390
+				add_state_core = 389
+			}
+		}
+	}
+}
+
+country_event = {
+	id = agency.3
+	title = agency.3.t
+	desc = agency.3.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = agency.3.a
+		ai_chance = { factor = 1 } # 0% шанс выбора этой опции ИИ
+		KES = {
+			change_tag_from = AGT
+		}
+		hidden_effect = { 
+			country_event = { id = agency.4 days = 3 }
+			release = KES
+			KES = {
+				transfer_state = 373
+				transfer_state = 392
+				transfer_state = 391
+				transfer_state = 394
+				transfer_state = 393
+				transfer_state = 395
+				transfer_state = 396
+				transfer_state = 369
+				transfer_state = 261
+				transfer_state = 816
+				transfer_state = 362
+				transfer_state = 361
+				transfer_state = 360
+				transfer_state = 358
+				transfer_state = 359
+				add_state_core = 373
+				add_state_core = 392
+				add_state_core = 391
+				add_state_core = 394
+				add_state_core = 393
+				add_state_core = 395
+				add_state_core = 396
+				add_state_core = 369
+				add_state_core = 261
+				add_state_core = 816
+				add_state_core = 362
+				add_state_core = 361
+				add_state_core = 360
+				add_state_core = 358
+				add_state_core = 359
+			}
+		}
+	}
+	
+	option = {
+		name = agency.3.b
+		ai_chance = { factor = 99 } # 100% шанс выбора этой опции ИИ
+		# Ничего не делает
+		hidden_effect = { 
+			country_event = { id = agency.4 days = 3 }
+			release = KES
+			KES = {
+				transfer_state = 373
+				transfer_state = 392
+				transfer_state = 391
+				transfer_state = 394
+				transfer_state = 393
+				transfer_state = 395
+				transfer_state = 396
+				transfer_state = 369
+				transfer_state = 261
+				transfer_state = 816
+				transfer_state = 362
+				transfer_state = 361
+				transfer_state = 360
+				transfer_state = 358
+				transfer_state = 359
+				add_state_core = 373
+				add_state_core = 392
+				add_state_core = 391
+				add_state_core = 394
+				add_state_core = 393
+				add_state_core = 395
+				add_state_core = 396
+				add_state_core = 369
+				add_state_core = 261
+				add_state_core = 816
+				add_state_core = 362
+				add_state_core = 361
+				add_state_core = 360
+				add_state_core = 358
+				add_state_core = 359
+			}
+		}
+	}
+}
+
+country_event = {
+	id = agency.4
+	title = agency.4.t
+	desc = agency.4.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = agency.4.a
+		ai_chance = { factor = 100 } # 100% шанс выбора этой опции ИИ
+		news_event = { id = news.410 }
+		hidden_effect = { 
+			leave_faction = yes
+			release = AMH
+			AMH = {
+				transfer_state = 372
+				transfer_state = 690
+				transfer_state = 686
+				transfer_state = 696
+				transfer_state = 371
+				transfer_state = 370
+				transfer_state = 368
+				transfer_state = 367
+				transfer_state = 366
+				transfer_state = 365
+				transfer_state = 364
+				transfer_state = 363
+				add_state_core = 372
+				add_state_core = 371
+				add_state_core = 370
+				add_state_core = 368
+				add_state_core = 367
+				add_state_core = 366
+				add_state_core = 365
+				add_state_core = 364
+				add_state_core = 363
+			}	
+		}
+		AMH = {
+			change_tag_from = AGT
+		}
+		
+	}	
+}

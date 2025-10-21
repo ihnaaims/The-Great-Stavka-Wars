@@ -1,0 +1,200 @@
+focus_tree = {
+	id = american_hunta
+	
+	country = {
+	    factor = 0
+		modifier = {
+		    add = 10
+			tag = AMH
+		}
+	}
+    default = no
+	
+	continuous_focus_position = { x = 5000 y = 5000 }
+	
+	focus = {
+	    id = amh_focus
+		icon = GFX_goal_dnr_pony_army
+		x = 1
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	
+	focus = {
+		id = amh_lendlise
+		prerequisite = { focus = amh_focus }
+		icon = GFX_goal_dnr_pony_army
+		x = 5
+		y = 1
+		cost = 4 
+		completion_reward = {
+			add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 5000
+            }
+		}
+	}
+	
+	focus = {
+		id = amh_prom
+		prerequisite = { focus = amh_focus }
+		icon = GFX_goal_dnr_pony_army
+		x = -4
+		y = 1
+		cost = 4 
+		completion_reward = {
+			add_ideas = {
+				ideas11 
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_prom1
+		prerequisite = { focus = amh_prom }
+		icon = GFX_goal_dnr_pony_army
+		x = -5
+		y = 2
+		cost = 4 
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.7
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_prom2
+		prerequisite = { focus = amh_prom }
+		icon = GFX_goal_dnr_pony_army
+		x = -3
+		y = 2
+		cost = 4 
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.7
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_prom3
+		prerequisite = { focus = amh_prom1 }
+		prerequisite = { focus = amh_prom2 }
+		icon = GFX_goal_dnr_pony_army
+		x = -4
+		y = 3
+		cost = 4 
+		completion_reward = { 
+		}
+	}
+	
+	focus = {
+		id = amh_army
+		prerequisite = { focus = amh_focus }
+		icon = GFX_goal_dnr_pony_army
+		x = 0
+		y = 1
+		cost = 4 
+		completion_reward = {
+			add_ideas = {
+				ideas9
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_army1
+		prerequisite = { focus = amh_army }
+		icon = GFX_goal_dnr_pony_army
+		x = 1
+		y = 2
+		cost = 4 
+		completion_reward = {
+			add_ideas = {
+				ideas11
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_army2
+		prerequisite = { focus = amh_army }
+		icon = GFX_goal_dnr_pony_army
+		x = -1
+		y = 2
+		cost = 4 
+		completion_reward = {
+			add_war_support = 0.1
+			add_stability = -0.04
+		}
+	}
+	
+	focus = {
+		id = amh_army3
+		prerequisite = { focus = amh_army1 }
+		prerequisite = { focus = amh_army2 }
+		icon = GFX_goal_dnr_pony_army
+		x = 0
+		y = 3
+		cost = 4 
+		completion_reward = {
+			add_manpower = 150000
+		}
+	}
+	
+	focus = {
+		id = amh_science
+		prerequisite = { focus = amh_focus }
+		icon = GFX_goal_dnr_pony_army
+		x = 3
+		y = 1
+		cost = 4 
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = electronics
+			}
+		}
+	}
+	
+	focus = {
+		id = amh_science1
+		prerequisite = { focus = amh_science }
+		icon = GFX_goal_dnr_pony_army
+		x = 3
+		y = 2
+		cost = 4 	
+		completion_reward = {
+			add_research_slot = 1
+		}	
+	}
+	
+	focus = {
+		id = amh_science2
+		prerequisite = { focus = amh_science1 }
+		icon = GFX_goal_dnr_pony_army
+		x = 3
+		y = 3
+		cost = 4 
+		completion_reward = {
+        add_tech_bonus = {
+            bonus = 0.3
+            uses = 2
+            category = infantry_weapons
+        }
+        add_tech_bonus = {
+            bonus = 0.5
+            uses = 1
+            category = artillery
+		}
+	}	
+}	

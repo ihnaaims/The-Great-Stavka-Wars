@@ -1,0 +1,352 @@
+focus_tree = {
+	id = snrr_focus
+	
+	country = {
+	    factor = 0
+		modifier = {
+		    add = 10
+			tag = LNR
+		}
+	}
+    default = no
+	
+	continuous_focus_position = { x = 5000 y = 5000 }
+	
+	focus = {
+	    id = snrr_focus1
+		icon = GFX_goal_lnr_zovlenskiy 
+		x = 7
+		y = 0  
+		cost = 1
+		completion_reward = {
+			add_political_power = -100
+			add_stability = -0.1
+			add_war_support = -0.1
+		}
+		hidden_effect = {
+			country_event = { id = snrr_crisis.1 }
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic1
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_focus1 } 		
+		x = 4
+		y = 1  
+		cost = 5
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic2
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic1 } 		
+		x = 1
+		y = 3  
+		cost = 5
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic3
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic2 }
+		prerequisite = { focus = snrr_economic1 }	
+		x = 4
+		y = 4  
+		cost = 5
+		completion_reward = {
+			add_ideas = lnr_logistic_ideas
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic4
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic2 }
+		prerequisite = { focus = snrr_economic3 }	
+		x = 1
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic5
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic4 } 
+		prerequisite = { focus = snrr_economic3 }	
+		x = 3
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_economic6
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic5 }	
+		x = 3
+		y = 8
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		} 
+	}
+	
+	focus = {
+	    id = snrr_politic1
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_focus1 }	
+		x = 7
+		y = 2  
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_politic2 #выбор направления тоесть монархия или республика#
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_politic1 }
+		x = 9
+		y = 3  
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_politic3
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_politic1 }
+		x = 7
+		y = 4  
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_politic4
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_politic3 }
+		x = 6  
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_politic5
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_politic3 }
+		x = 9
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+	    id = snrr_politic6
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_politic4 }
+		prerequisite = { focus = snrr_politic5 }
+		x = 7  
+		y = 8
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+	    id = snrr_army1
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_focus1 }
+		x = 13  
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+	    id = snrr_army2
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army1 }
+		x = 11  
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+	    id = snrr_army3        
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army1 }
+		x = 15  
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_army4
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army2 }  
+		prerequisite = { focus = snrr_army3 }
+		x = 15  
+		y = 7
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_army5
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army3 }
+		prerequisite = { focus = snrr_army2 }   
+		x = 11  
+		y = 7
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_army6 
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army5 }
+		prerequisite = { focus = snrr_army4 }
+		x = 13  
+		y = 8
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_army7
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_army1 }
+		x = 13  
+		y = 4
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+	    id = snrr_focus2
+		icon = GFX_goal_lnr_zovlenskiy
+		prerequisite = { focus = snrr_economic6 }
+		prerequisite = { focus = snrr_politic6 }
+		prerequisite = { focus = snrr_army6 }
+		x = 8
+		y = 11
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+}
+
+focus_tree = {
+	id = snrr_proeb_tree  
+	
+	country = {
+	    factor = 0
+		modifier = {
+		    add = 10
+			tag = LNR
+		}
+	}
+    default = no
+	
+	continuous_focus_position = { x = 5000 y = 5000 }
+
+	focus = {
+	    id = snrr_proeb_focus1
+		icon = GFX_goal_lnr_zovlenskiy
+		x = 6
+		y = 1
+		cost = 5
+	}
+	
+	focus = {
+	    id = snrr_proeb_focus2
+		icon = GFX_goal_lnr_zovlenskiy
+		x = 4
+		y = 3
+		cost = 5
+		prerequisite = { focus = snrr_proeb_focus1 }
+		mutually_exclusive = { focus = snrr_proeb_focus3 }
+	}
+	
+	focus = {
+	    id = snrr_proeb_focus3
+		icon = GFX_goal_lnr_zovlenskiy
+		x = 8
+		y = 3
+		cost = 5
+		prerequisite = { focus = snrr_proeb_focus1 }
+		mutually_exclusive = { focus = snrr_proeb_focus2 }
+	}
+	focus = {
+	    id = snrr_proeb_focus4
+		icon = GFX_goal_lnr_zovlenskiy
+		x = 6
+		y = 5  
+		cost = 5
+		prerequisite = { 
+		focus = snrr_proeb_focus3 
+		focus = snrr_proeb_focus2
+		}
+	}
+}	

@@ -1,0 +1,47 @@
+################
+# SUPER EVENTS #
+################
+
+add_namespace = super
+
+country_event = { #denere war
+	id = super.100
+	title = super.100.t
+	desc = super.100.d
+	picture = GFX_report_event_diplomatic_message
+	
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.100.a
+		
+		set_global_flag = DNR_war
+		set_global_flag = Super_Event_Visible
+		play_song = "american_civilwar"
+	}
+}
+
+country_event = { #denere war
+	id = super.101
+	title = super.101.t
+	desc = super.101.d
+	picture = GFX_report_event_diplomatic_message
+	
+	is_triggered_only = yes
+	
+	fire_only_once = yes
+	
+	hidden = yes
+	
+	option = {
+		name = super.101.a
+		
+		set_global_flag = DNR_win
+		set_global_flag = Super_Event_Visible
+		play_song = "american_civilwar"
+	}
+}

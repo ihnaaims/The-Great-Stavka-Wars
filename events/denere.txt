@@ -1,0 +1,96 @@
+add_namespace = denere
+
+country_event = {
+	id = denere.1
+	title = denere.1.t
+	desc = denere.1.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = denere.1.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		hidden_effect = {
+			add_manpower = 7000
+		} 
+	}	
+}
+
+country_event = {
+	id = denere.2
+	title = denere.2.t
+	desc = denere.2.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = denere.2.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ	
+		LNR = {
+			country_event = { id = denere.3 days = 3 }
+		}
+	}	
+}
+
+country_event = {
+	id = denere.3
+	title = denere.3.t
+	desc = denere.3.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = denere.3.a
+		ai_chance = { factor = 30 }
+		DNR = {
+			country_event = { id = denere.4 days = 7 }
+		}
+	}
+	option = {
+		name = denere.3.b
+		ai_chance = { factor = 70 }
+		DNR = {
+			country_event = { id = denere.6 days = 7 }
+		}
+	}		
+}
+
+country_event = {
+    id = denere.4
+    title = denere.4.t
+    desc = denere.4.d
+    picture = GFX_report_event_generic_civil_war
+
+    is_triggered_only = yes
+
+    option = {
+        name = denere.4.a
+        ai_chance = { factor = 50 }
+        annex_country = {
+            target = LNR
+            transfer_troops = yes
+        }
+    }
+}
+
+country_event = {
+	id = denere.6
+	title = denere.6.t
+	desc = denere.6.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = denere.6.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+			declare_war_on = {
+				target = LNR
+				type = annex_everything
+			}	
+		}	
+	}	
+}

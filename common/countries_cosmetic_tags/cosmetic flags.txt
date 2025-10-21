@@ -1,0 +1,12 @@
+VGK_new_flag = {
+    graphical_culture = generic
+    color = { 0 0 0 }
+
+    ideology_names = {
+        fascism = "Stavka_name"
+    }
+
+    fascism = {
+        icon = "GFX_flag_VGK_new_flag"
+    }
+}

@@ -1,0 +1,59 @@
+﻿###########################
+# News Events
+###########################
+
+add_namespace = news
+
+###American civil war
+news_event = {
+	id = news.410
+	title = news.410.t
+	desc = news.410.desc
+	picture = GFX_news_event_075
+	
+	major = yes
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}	
+	
+	# Вариант для всех остальных стран
+	option = {
+		name = news.410.a
+		ai_chance = { factor = 100 }
+		trigger = {
+			NOT = {
+				OR = {
+					tag = ANT
+					tag = AMH
+					tag = KES
+					tag = MKM
+				}
+			}
+		}
+		hidden_effect = { 
+			set_country_flag = amrcivwar_has_began
+		}
+	}
+	
+	# Вариант только для AMH / ANT / KES / MKM
+	option = {
+		name = news.410.b
+		ai_chance = { factor = 100 }
+		trigger = {
+			OR = {
+				tag = ANT
+				tag = AMH
+				tag = KES
+				tag = MKM
+			}
+		}
+		hidden_effect = { 
+			set_country_flag = amrcivwar_has_began
+		}
+	}
+}
+
+
+

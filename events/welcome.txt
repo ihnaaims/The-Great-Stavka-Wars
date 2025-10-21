@@ -1,0 +1,14 @@
+add_namespace = welcome
+
+	 country_event = {
+	    id = welcome.1
+		title = welcome.1t
+		desc = welcome.1d
+		picture = GFX_report_event_usa_amelia_earhart_airplane
+		is_triggered_only = yes
+		option = {
+		    name = welcome.1a
+			ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		}	
+	}	
+}	

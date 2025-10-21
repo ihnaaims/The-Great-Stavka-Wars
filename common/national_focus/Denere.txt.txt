@@ -1,0 +1,170 @@
+focus_tree = { 
+    id = Denere_focus
+	
+	country = {
+	    factor = 0
+		modifier = {
+		    add = 10
+			tag = DNR
+		}
+	}
+    default = no
+	
+	continuous_focus_position = { x = 5000 y = 5000 }
+	
+	focus = {
+	    id = dnr_focus1
+		icon = GFX_goal_dnr_pushilin 
+		x = 11
+		y = 0
+		cost = 2
+		completion_reward = {
+		    country_event = { id = denere.1 } 
+		}
+	}	
+	
+	focus = {
+	    id = dnr_focus2
+		prerequisite = { focus = dnr_focus1 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 2
+		cost = 4
+		completion_reward = {
+		    army_experience = 20
+			add_command_power = 40 
+		}
+	}
+	focus = {
+	    id = dnr_focus3
+		prerequisite = { focus = dnr_focus2 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 4
+		cost = 6
+		completion_reward = {
+			add_war_support = 0.2 
+			add_stability = -0.1
+		}
+	}		
+	focus = {
+	    id = dnr_focus4
+		prerequisite = { focus = dnr_focus3 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 9
+		y = 6
+		cost = 6
+		completion_reward = {
+		    upgrade_economy_law = yes
+		    add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}	
+	focus = {
+	    id = dnr_focus5
+		prerequisite = { focus = dnr_focus3 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 6
+		cost = 6
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = infantry_weapons  
+			}
+		}
+	}
+	focus = {
+	    id = dnr_focus6
+		prerequisite = { focus = dnr_focus3 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 13
+		y = 6
+		cost = 6
+		completion_reward = {
+			add_manpower = 150000
+			add_war_support = 0.05
+			add_stability = -0.02
+		}
+	}
+	focus = {
+		id = dnr_focus7
+		prerequisite = { focus = dnr_focus4 }
+		prerequisite = { focus = dnr_focus5 }
+		mutually_exclusive = { focus = dnr_focus8 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 10
+		y = 8
+		cost = 4
+		completion_reward = {
+		    army_experience = 15
+			add_command_power = 30
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}	
+		}
+	}
+	focus = {
+		id = dnr_focus8
+		prerequisite = { focus = dnr_focus6 }
+		prerequisite = { focus = dnr_focus5 }
+		mutually_exclusive = { focus = dnr_focus7 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 12
+		y = 8
+		cost = 5
+		completion_reward = {
+			air_experience = 25
+			add_equipment_to_stockpile = {
+			type = fighter_equipment_1
+			amount = 200
+			}
+		}
+	}	
+	focus = {
+		id = dnr_focus9
+		prerequisite = { 
+			focus = dnr_focus7
+			focus = dnr_focus8
+		}
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 10
+		cost = 3
+		completion_reward = {
+			add_ideas = dnr_ideas2
+		}
+	}	
+	focus = {
+		id = dnr_focus10
+		prerequisite = { focus = dnr_focus9 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 12
+		cost = 8
+		completion_reward = {
+			declare_war_on = {
+				target = KRI
+				type = annex_everything
+			}
+		}
+	}	
+	focus = {
+		id = dnr_focus11
+		prerequisite = { focus = dnr_focus10 }
+		icon =  GFX_goal_dnr_pushilin 
+		x = 11
+		y = 14
+		cost = 8 
+		completion_reward = {
+			DNR = {
+				country_event = { id = denere.2 days = 3 }
+			}
+		}
+	}	
+		

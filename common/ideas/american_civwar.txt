@@ -1,0 +1,61 @@
+ideas = {
+
+	country = {
+		ideas9 = {
+		
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.1
+			}	
+		}
+	}
+	
+	country = {
+		ideas10 = {
+		
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			modifier = {
+			}	
+		}
+	}
+	
+	country = {
+		ideas11 = {
+		
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			modifier = {
+				consumer_goods_factor = -0.1
+			}	
+		}
+	}
+}	
+	

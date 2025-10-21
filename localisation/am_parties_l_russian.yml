@@ -1,0 +1,30 @@
+﻿l_russian:
+Shiza:0 "Шизофренизм"
+Shiza_noun:0 "Шизофренизм"
+Shiza_desc:0 "Правительство шизов"
+Shiza1:0 "Шизофренизм"
+Shiza1_desc:0 "режим территорий под властью шизов"
+TBV_communism_party:0 "(расстреляны)"
+TBV_fascism_party:0 "(расстреляны)"
+TBV_neutrality_party:0 "Регенство Табоври"
+TBV_democtratic_party:0 "(расстреляны)"
+
+ communism:0 "Коммунизм"
+ communism_noun:0 "Коммунизм"
+ 
+ democratic:0 "Демократия"
+ democratic_noun:0 "Демократия"
+ 
+ fascism:0 "Фашизм"
+ fascism_noun:0 "Фашизм"
+ fascism_desc:0 "Тоталитарный режим"
+ 
+ communism_desc:0 ""
+ 
+ democratic_desc:0 ""
+ 
+ conservatism:0 ""
+ conservatism_desc:0 ""
+ 
+ liberalism:0 ""
+ liberalism_desc:0 ""

@@ -1,0 +1,22 @@
+soundeffect = {
+	name = se_04
+	loop = no
+	sounds = {
+		sound = se_04
+	    }
+	is3d = no #НЕ ТРОГАТЬ
+ 	max_audible = 1 #НЕ ТРОГАТЬ
+	max_audible_behaviour = fail #НЕ ТРОГАТЬ
+	volume = 4.5
+}	
+soundeffect = {
+	name = minsk_wot_music
+	loop = no
+	sounds = {
+		sound = minsk_wot_music
+	    }
+	is3d = no #НЕ ТРОГАТЬ
+ 	max_audible = 1 #НЕ ТРОГАТЬ
+	max_audible_behaviour = fail #НЕ ТРОГАТЬ
+	volume = 4.5
+}	

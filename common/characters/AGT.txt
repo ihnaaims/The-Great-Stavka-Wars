@@ -1,0 +1,14 @@
+characters = {    
+	AGT_military_hunta = {
+		name = AGT_CHARACTER_HUNTA
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_agt_hunta_large"
+			}
+		}
+		country_leader = {
+			ideology = totalitarizm
+			expire = "1965.1.1.1"
+		}
+	}	
+}	

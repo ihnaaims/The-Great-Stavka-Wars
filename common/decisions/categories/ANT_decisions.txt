@@ -1,0 +1,36 @@
+ANT_civil_war_decisions = {
+	civilwar_decision_1 = {
+		icon = generic_industry
+		available = {
+			has_war = no
+		}
+		allowed = {
+			tag = ANT
+		}	
+		visible = {
+			always = yes
+		}
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			declare_war_on = {
+                target = MKM
+                type = annex_everything
+            }
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1
+				has_political_power > 55
+			}
+			modifier = {
+				factor = 2
+				has_political_power > 100
+			}
+		}
+	}
+	civilwar_decision_2 = {
+	
+	}
+}

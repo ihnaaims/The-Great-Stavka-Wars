@@ -1,0 +1,37 @@
+add_namespace = lenere
+
+country_event = {
+	id = lenere.1
+	title = lenere.1.t
+	desc = lenere.1.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = lenere.1.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		hidden_effect = {
+			add_ideas = ideas_lnr_1
+			add_ideas = ideas_lnr_2
+			add_ideas = ideas_lnr_3
+			add_ideas = ideas_lnr_4
+		}
+	}
+}
+country_event = {
+	id = lenere.7
+	title = lenere.7.t
+	desc = lenere.7.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = lenere.7.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		hidden_effect = {
+			load_focus_tree = snrr_proeb_tree
+		}
+	}
+}

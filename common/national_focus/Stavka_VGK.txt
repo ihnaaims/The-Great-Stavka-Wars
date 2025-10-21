@@ -1,0 +1,574 @@
+focus_tree = { 
+    id = Stavka_focus
+	
+	country = {
+	    factor = 0
+		modifier = {
+		    add = 10
+			tag = VGK
+		}
+	}
+    default = no
+	
+	continuous_focus_position = { x = 5000 y = 5000 }
+	
+    focus = {
+        id = VGK_focus
+        icon = GFX_goal_vgk_stavka_leader
+        x = 10
+        y = 0 
+        cost = 2
+		completion_reward = {
+		    country_event = { id = stavka.2 }
+		}
+    }
+
+    focus = {
+        id = VGK_political 
+        icon = GFX_goal_vgk_stavka_leader  
+        prerequisite = { focus = VGK_focus }
+        x = 11
+        y = 1
+        cost = 4
+		completion_reward = {
+			add_manpower = -13429
+			hidden_effect = {
+				country_event = { id = stavka.4 days = 1 }
+			}
+		}
+    }
+
+    focus = {
+        id = VGK_political2
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_focus }
+        x = 9
+        y = 1
+        cost = 4
+		completion_reward = {
+			add_political_power = 30
+			add_timed_idea = {
+				idea = ideas_stavka1
+				days = 180
+			}
+		}
+    }
+	
+	focus = {
+        id = VGK_political3
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_political }
+		 prerequisite = { focus = VGK_political2 }
+        x = 10
+        y = 2
+        cost = 5
+		completion_reward = {	
+			add_political_power = 10
+			add_stability = 0.07
+			country_event = { id = stavka.5 days = 1 }
+		}
+	}
+	
+	focus = {
+        id = VGK_agresive 
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_political3 }
+		mutually_exclusive { focus = VGK_pacifist }
+        x = 5
+        y = 3
+        cost = 0
+		available = {
+			always = no
+		}	
+    }
+
+	focus = {
+        id = VGK_agresive1
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_agresive }
+        x = 4
+        y = 4
+        cost = 10
+		completion_reward = {
+		}
+    }
+	
+	focus = {
+        id = VGK_agresive2
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_agresive1 }
+        x = 3
+        y = 5
+        cost = 10
+    }		
+	
+	focus = {
+        id = VGK_agresive3    
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_agresive1 }
+        x = 5
+        y = 5
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_agresive4
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_agresive2 }
+        x = 3
+        y = 6
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_agresive5
+        icon = GFX_goal_vgk_stavka_leader
+        prerequisite = { focus = VGK_agresive2 }
+		prerequisite = { focus = VGK_agresive3 }
+        x = 5
+        y = 6
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_agresive6
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_agresive3 }
+        x = 7
+        y = 6
+        cost = 10
+		completion_reward = {
+		}
+    }		
+	
+	focus = {
+        id = VGK_agresive7
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_agresive4 }
+		prerequisite = { focus = VGK_agresive5 }
+        x = 4
+        y = 7
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_agresive8
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_agresive7 }
+		prerequisite = { focus = VGK_agresive5 }
+        x = 5
+        y = 8
+        cost = 10
+		completion_reward = {
+		}
+    }	
+
+	focus = {
+        id = VGK_pacifist
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_political3 }
+		mutually_exclusive { focus = VGK_agresive }
+        x = 15
+        y = 3
+        cost = -0
+		
+		available = {
+			always = no
+		}		
+		
+		completion_reward = {
+		}
+    }	
+	
+	focus = {
+        id = VGK_pacifist2
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist }
+        x = 16
+        y = 4
+        cost = 4
+		completion_reward = {
+			country_event = { id = stavka.pacific }
+			add_political_power = 20
+		}
+    }	
+   
+  	focus = {
+        id = VGK_pacifist3
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist2 }
+        x = 15
+        y = 5
+        cost = 5
+		completion_reward = {
+			554 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}	
+			454 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}
+			553 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}
+			677 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}	
+			455 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}
+			453 = {
+				add_building_construction = {
+				type = Infrastructure
+				level = 1
+				}
+			}		
+		}
+	}
+
+  	focus = {
+        id = VGK_pacifist4
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist2 }
+        x = 17
+        y = 5
+        cost = 10
+		completion_reward = {
+			add_ideas = ideas_stavka2
+		}
+    }
+
+  	focus = {
+        id = VGK_pacifist5
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist3 }
+        x = 13
+        y = 6
+        cost = 6
+		available = {
+			has_completed_focus = VGK_war3
+		}	
+		
+		completion_reward = {
+			SNC = {
+				country_event = { id = stavka.271 days = 13 }
+			}	
+		}
+    }		
+	
+  	focus = {
+        id = VGK_pacifist6
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist3 }
+		prerequisite = { focus = VGK_pacifist4 }		
+        x = 16
+        y = 6
+        cost = 7
+		completion_reward = {
+			add_ideas = ideas_stavka4
+			add_ideas = ideas_stavka5
+		}
+    }	
+
+  	focus = {
+        id = VGK_pacifist7
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist4 }		
+        x = 18
+        y = 6
+        cost = 6
+		completion_reward = {
+			add_timed_idea = {
+				idea = ideas_stavka3
+				days = 120
+			}
+		}
+    }	
+	
+  	focus = {
+        id = VGK_pacifist8
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist4 }
+		prerequisite = { focus = VGK_pacifist7 }		
+        x = 17
+        y = 7
+        cost = 5
+		completion_reward = {
+		453 = {
+				add_building_construction = {
+				type = bunker
+				level = 2
+				province = 11979
+				}
+				add_building_construction = {
+				type = bunker
+				level = 2
+				province = 11922
+				}
+				add_building_construction = {
+				type = bunker
+				level = 2
+				province = 1112
+				}
+			}	
+		}	
+    }
+	
+	focus = {
+        id = VGK_pacifist13
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist8 }		
+        x = 18
+        y = 9
+        cost = 6
+		completion_reward = {
+		676 = {
+				add_building_construction = {
+				type = bunker
+				level = 1
+				province = 6826
+				}
+				add_building_construction = {
+				type = bunker
+				level = 1
+				province = 10973
+				}
+			}
+		1011 = {
+				add_building_construction = {
+				type = bunker
+				level = 1
+				province = 78
+				}
+				add_building_construction = {
+				type = bunker
+				level = 1
+				province = 12726
+				}
+				add_building_construction = {
+				type = bunker
+				level = 1
+				province = 2089
+				}
+			}	
+		291 = {	
+			add_building_construction = {
+				type = bunker
+				level = 1
+				province = 12855
+				}
+			}
+		}	
+    }	
+
+  	focus = {
+        id = VGK_pacifist9
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist6 }
+		prerequisite = { focus = VGK_pacifist8 }		
+        x = 16
+        y = 8
+        cost = 8
+		completion_reward = {
+			country_event = { id = stavka.1488 }
+		}
+    }
+
+  	focus = {
+        id = VGK_war
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { 
+		focus = VGK_agresive
+		focus = VGK_pacifist 
+		}		
+        x = 10
+        y = 4
+        cost = 6
+		completion_reward = {
+		country_event = { id = stavka.10 days = 1}
+		}
+    }	
+
+  	focus = {
+        id = VGK_war1
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_war }		
+        x = 9
+        y = 5
+        cost = 6
+		completion_reward = {
+			MOS = {
+				country_event = { id = murino.1 days = 7 }
+			}
+		}
+    }
+
+  	focus = {
+        id = VGK_war2
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_war }		
+        x = 11
+        y = 5
+        cost = 6
+		completion_reward = {
+			DNR = {
+				country_event = { id = stavka.7 }
+			}
+			FIZ = {
+				country_event = { id = stavka.8 }
+			}
+		}
+    }
+
+  	focus = {
+        id = VGK_war3
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { 
+		focus = VGK_war1		
+        focus = VGK_war2
+		}
+		x = 10
+        y = 6
+        cost = 6
+		completion_reward = {
+			army_experience = 20 
+			add_doctrine_cost_reduction = { cost_reduction = 0.5 uses = 1 	category = land_doctrine }
+			hidden_effect = {
+				country_event = { id = stavka.9 days = 1 }
+			}
+		}
+    }
+
+  	focus = {
+        id = VGK_agresive_war
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_agresive6 }
+		prerequisite = { focus = VGK_war3 }
+		mutually_exclusive = { focus = VGK_pacifist_war }
+		x = 7
+        y = 7
+        cost = -0
+		available = {
+			always = no
+		}
+		
+		completion_reward = {
+		}
+    }
+
+  	focus = {
+        id = VGK_pacifist_war
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_pacifist5 }
+		prerequisite = { focus = VGK_war3 }
+		mutually_exclusive = { focus = VGK_agresive_war }
+		x = 13
+        y = 7
+        cost = -0
+		available = {
+			always = no
+		}
+		completion_reward = {
+		}
+    }
+
+  	focus = {
+        id = VGK_4_war
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = {
+		focus = VGK_agresive_war
+		focus = VGK_pacifist_war
+		}
+		x = 10
+        y = 8
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+  	focus = {
+        id = VGK_agresive_war1
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { 
+		focus = VGK_agresive_war
+	    focus = VGK_pacifist_war
+      	}
+		prerequisite = { focus = VGK_4_war }	
+		x = 7
+        y = 9
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+  	focus = {
+        id = VGK_agresive_war2
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_4_war }	
+		x = 10
+        y = 9
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+  	focus = {
+        id = VGK_pacifist_war1
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { 
+		focus = VGK_agresive_war
+	    focus = VGK_pacifist_war
+      	}
+		prerequisite = { focus = VGK_4_war }	
+		x = 13
+        y = 9
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_total_war
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_agresive_war1 }
+		prerequisite = { focus = VGK_agresive_war2 }
+		prerequisite = { focus = VGK_pacifist_war1 }	
+		x = 10
+        y = 10
+        cost = 10
+		completion_reward = {
+		}
+    }
+
+	focus = {
+        id = VGK_total_war2
+        icon = GFX_goal_vgk_stavka_leader
+		prerequisite = { focus = VGK_total_war }	
+		x = 10
+        y = 11
+        cost = 10
+		completion_reward = {
+		}
+    }	

@@ -1,0 +1,85 @@
+bookmarks = {
+	bookmark = {
+		name = "STAVKA_RISES_NAME"
+		desc = "STAVKA_RISES_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "DNR"
+		default = yes
+		
+		interesting_countries = {
+		MOS
+		VПK
+		AGT
+		LNR
+		DNR 
+		}
+		
+		"DNR" = {
+		history = "DNR_STAVKA_RISES_DESC"
+		ideology = fascism
+		ideas = {
+			dnr_ideas2
+		}
+			focuses = {
+				dnr_focus11
+			}
+		}
+		
+		"VGK" = {
+		history = "VGK_STAVKA_RISES_DESC"
+		ideology = fascism
+		ideas = {
+		}
+			focuses = {
+				VGK_total_war2
+				VGK_pacifist_war1
+				VGK_agresive8
+			}
+		}
+		
+		"LNR" = {
+		history = "LNR_STAVKA_RISES_DESC"
+		ideology = neutrality
+		ideas = {
+		}
+			focuses = {
+				dnr_focus11
+			}
+		}
+		
+		
+		"AGT" = {
+		history = "AGT_STAVKA_RISES_DESC"
+		ideology = neutrality
+		ideas = {
+			ideas2
+			ideas1
+		}
+			focuses = {
+				focus1
+				focus3
+				focus4
+			}
+		}
+		
+		"CHE"={
+			minor = yes
+			history = "MEXICO_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				MEX_church_power_2
+				MEX_politicised_army
+				MEX_oil_concessions
+			}
+			focuses = {
+				
+			}
+		}
+
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

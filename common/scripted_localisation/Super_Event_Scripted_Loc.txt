@@ -1,0 +1,55 @@
+#Titles
+defined_text = {
+    name = get_super_event_title
+		
+	text = {
+        trigger = {
+            has_global_flag = DNR_war
+        }
+        localization_key = "sp_event_Denere_war"
+    }
+	
+		text = {
+        trigger = {
+            has_global_flag = DNR_win
+        }
+        localization_key = "sp_event_Denere_Random"
+    }
+}
+
+#Remarks
+defined_text = {
+    name = get_super_event_remark
+   
+	text = { 
+        trigger = {
+            has_global_flag = DNR_war
+        }
+        localization_key = "sp_event_Denere_war_REMARK"
+    }
+	
+	text = { 
+        trigger = {
+            has_global_flag = DNR_win
+        }
+        localization_key = "sp_event_Denere_Random_REMARK"
+    }
+}
+#Quotes
+defined_text = {
+    name = get_super_event_quote
+
+	text = {
+        trigger = {
+            has_global_flag = DNR_war
+        }
+        localization_key = "sp_event_Denere_war_QUOTE"
+    }
+	
+	text = {
+        trigger = {
+            has_global_flag = DNR_win
+        }
+        localization_key = "sp_event_Denere_Random_QUOTE"
+    }
+}

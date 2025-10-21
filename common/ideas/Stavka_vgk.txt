@@ -1,0 +1,108 @@
+ideas = { 	
+	
+	country = {
+        ideas_stavka1 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+			    fascism_drift = 0.02
+			}	
+		
+		}
+	}
+	
+	country = {
+        ideas_stavka2 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+			   army_org_regain = 0.05
+			   army_defence_factor = 0.05
+			}	
+		}
+	}
+	
+	country = {
+        ideas_stavka3 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_bunker_factor = 0.3
+			}	
+		}
+	}
+	country = {
+        ideas_stavka4 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				air_ace_bonuses_factor = 0.2
+				air_agility_factor = 0.1
+				air_attack_factor = 0.15
+			}	
+		}
+	}
+	country = {
+        ideas_stavka5 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				air_interception_detect_factor = 0.05
+				static_anti_air_damage_factor = 0.1
+				static_anti_air_hit_chance_factor = 0.05
+			}	
+		}
+	}
+}	
+	

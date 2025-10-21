@@ -1,0 +1,11 @@
+
+sound = {
+	name = "se_04" #Назва звуку
+	file = "menu/se_04.wav" ## шлях до звуку
+	always_load = no
+}
+sound = {
+	name = "american_civilwar" #Назва звуку
+	file = "menu/american_civilwar.wav" ## шлях до звуку
+	always_load = no
+}

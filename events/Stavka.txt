@@ -1,0 +1,252 @@
+add_namespace = stavka
+
+country_event = {
+	id = stavka.1
+	title = stavka.1.t
+	desc = stavka.1.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.1.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		hidden_effect = {
+			retire_country_leader = yes
+			
+			create_country_leader = {
+				name = "ZOV ZOVich"
+				desc = ""
+				picture = "gfx/leaders/VGK/DimDirich.dds"
+				expire = "1965.1.1"
+				ideology = rexism
+				traits = {
+				}
+			}
+			set_politics = {
+                ruling_party = fascism
+                elections_allowed = no
+                last_election = 1936.1.1
+                election_term_years = 4
+            }
+			set_cosmetic_tag = VGK_new_flag
+		}
+		complete_national_focus = VGK_pacifist_war
+	}
+}
+
+country_event = {
+	id = stavka.2
+	title = stavka.2.t
+	desc = stavka.2.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.2.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+	}
+}
+
+country_event = {
+	id = stavka.3
+	title = stavka.3.t
+	desc = stavka.3.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.3.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+	}
+}
+
+country_event = {
+	id = stavka.4
+	title = stavka.4.t
+	desc = stavka.4.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.4.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		manpower = -13792
+	}
+}
+
+country_event = {
+	id = stavka.5
+	title = stavka.5.t
+	desc = stavka.5.d
+	picture = GFX_report_event_generic_civil_war
+
+	trigger = {
+        has_focus_tree = Stavka_focus
+    }
+	
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.5.a
+		ai_chance = { factor = 100 }
+		
+		complete_national_focus = VGK_agresive
+	}
+
+	option = {
+		name = stavka.5.b
+		ai_chance = { factor = 0 }
+
+		complete_national_focus = VGK_pacifist
+	}
+}
+
+country_event = {
+    id = stavka.7
+    title = stavka.7.t
+    desc = stavka.7.d
+    is_triggered_only = yes
+	
+	option = {
+		name = stavka.7.a
+		ai_chance = { factor = 100 }
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 5000
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 300
+		}
+		add_equipment_to_stockpile = {
+			type = anti_tank_equipment
+			amount = 120
+		}		
+	}	
+}
+
+country_event = {
+    id = stavka.8
+    title = stavka.8.t
+    desc = stavka.8.d
+    is_triggered_only = yes
+	
+	option = {
+		name = stavka.8.a
+		ai_chance = { factor = 100 }
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3500
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 170
+		}
+		add_equipment_to_stockpile = {
+			type = anti_tank_equipment
+			amount = 80
+		}		
+	}	
+}
+
+country_event = {
+	id = stavka.9
+	title = stavka.9.t
+	desc = stavka.9.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.9.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		command_power = 10
+	}
+}
+
+country_event = {
+	id = stavka.10
+	title = stavka.10.t
+	desc = stavka.10.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.10.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		create_faction = VGK_faction
+	}
+}
+
+country_event = {
+	id = stavka.pacific
+	title = stavka.pacific.t
+	desc = stavka.pacific.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.pacific.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		add_war_support = -0.1
+		add_stability = 0.15
+		add_ideas = vgk_pacific
+	}
+}
+
+country_event = {
+	id = stavka.1488
+	title = stavka.1488.t
+	desc = stavka.1488.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.1488.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		add_war_support = 0.1
+		add_stability = 0.2
+		upgrade_economy_law = yes
+	}
+}
+
+country_event = {
+	id = stavka.271
+	title = stavka.271.t
+	desc = stavka.271.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.271.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+			country_event = { id = stavka.1939 days = 10 }	
+	}
+}
+
+country_event = {
+	id = stavka.1939
+	title = stavka.1939.t
+	desc = stavka.1939.d
+	picture = GFX_report_event_generic_civil_war
+
+	is_triggered_only = yes
+
+	option = {
+		name = stavka.1939.a
+		ai_chance = { factor = 100 } # 0% шанс выбора этой опции ИИ
+		hidden_effect = {
+			VGK = {
+				country_event = { id = stavka.1 days = 10 }
+			}	
+		}
+	}
+}

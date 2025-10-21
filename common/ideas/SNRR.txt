@@ -1,0 +1,122 @@
+ideas = {
+
+	country = {
+        ideas_lnr1 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+			    consumer_goods_factor = 0.5
+				political_power_gain = -0.15
+				production_speed_buildings_factor = -0.5 
+				industry_repair_factor = -0.3
+				industry_air_damage_factor = 0.2
+				industrial_capacity_factory = -0.25
+			}	
+		
+		}
+	}
+	
+	country = {
+        ideas_lnr2 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.05
+				justify_war_goal_time = 0.25
+			}
+		
+		}
+	}
+	
+	country = {
+        ideas_lnr3 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				resistance_target = 0.15
+				consumer_goods_factor = 0.05
+				stability_factor = -0.1
+			}
+		
+		}
+	}
+
+	country = {
+        ideas_lnr4 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				army_org_factor = -0.25           
+				army_org_regain = -0.20           
+				army_attack_factor = -0.15       
+				army_defence_factor = -0.15       
+				army_speed_factor = -0.10 
+			}
+		
+		}
+	}	
+	
+	country = {
+        ideas_lnr_5 = {
+  
+            allowed = {
+      		    always = yes
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}	
+				
+			removal_cost = -1
+			picture = chi_war_of_resistance2
+			
+			modifier = {
+				supply_consumption_factor = -0.05
+				supply_node_range = 0.2
+				army_org_factor = 0.02
+			}
+		
+		}
+	}
+	

@@ -1,0 +1,9 @@
+﻿l_russian:
+
+  sp_event_Denere_war:0 "Великодонецкая Война"
+  sp_event_Denere_war_QUOTE:0 "Началась велики война за данецки радничек нам всем пизда \n- Дон Хрякс"
+  sp_event_Denere_war_REMARK:0 "Боже храни ДНР" 
+
+  sp_event_Denere_Random:0 "Победа ДНР в войне"
+  sp_event_Denere_Random_QUOTE:0 "Слава донецкому народу! Слава ДНР! \n- Алексей Овальный "
+  sp_event_Denere_Random_REMARK:0 "Аве ДНРчане"

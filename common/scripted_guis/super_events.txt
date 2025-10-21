@@ -1,0 +1,47 @@
+scripted_gui = {
+
+	sp_event_window = {
+		window_name = "sp_event_window"
+		context_type = player_context
+
+		visible = {
+			has_global_flag = Super_Event_Visible
+		}
+		
+		triggers = {
+			Super_Event_Image_Denere_war_visible = {
+				has_global_flag = DNR_war
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_Random_War_visible = {
+				has_global_flag = DNR_win
+			}
+		}
+		
+		############
+		###BUTTON###
+		############
+		
+		effects = {
+			sp_event_close_button_click = {
+				clr_global_flag = Super_Event_Visible
+				
+				if = {
+					limit = {
+						has_global_flag = DNR_war
+					}
+					clr_global_flag = DNR_war
+				}
+				
+				if = {
+					limit = {
+						has_global_flag = DNR_win
+					}
+					clr_global_flag = DNR_win
+				}
+			}
+		}
+	}
+}
